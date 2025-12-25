@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>challenge 8</title>
+        <link rel="stylesheet" href="share/utils.css" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <div class="slide active flex-c a-center j-around" id="slide1">
+                <div class="question">
+                    Câu 01: "Đếm có bao nhiêu chữ 'D' trong một câu.
+                </div>
+                <div class="content">
+                    <input type="text" id="oneInput" />
+                    <div class="result" id="oneResult"></div>
+                    <button onclick="slide1()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide2">
+                <div class="question">Câu 02: Tiếng hét của người Scotland</div>
+                <div class="content">
+                    <input type="text" id="twoInput" />
+                    <div class="result" id="twoResult"></div>
+                    <button onclick="slide2()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide3">
+                <div class="question">Câu 03: Owofied a Sentence</div>
+                <div class="content">
+                    <input type="text" id="threeInput" />
+                    <div class="result" id="threeResult"></div>
+                    <button onclick="slide3()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide4">
+                <div class="question">Câu 04: Tìm Slug dựa vào URL</div>
+                <div class="content">
+                    <input type="text" id="fourInput" />
+                    <div class="result" id="fourResult"></div>
+                    <button onclick="slide4()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide5">
+                <div class="question">
+                    Câu 05: Letters Only 1 (Chỉ chữ cái 1)
+                </div>
+                <div class="content">
+                    <input type="text" id="fiveInput" />
+                    <div class="result" id="fiveResult"></div>
+                    <button onclick="slide5()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide6">
+                <div class="question">
+                    Câu 06: Find the Time (Tìm thời gian)
+                </div>
+                <div class="content">
+                    <input type="text" id="sixInput" />
+                    <div class="result" id="sixResult"></div>
+                    <button onclick="slide6()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide7">
+                <div class="question">Câu 07: Even Number?</div>
+                <div class="content">
+                    <input type="text" id="sevenInput" placeholder="1234..." />
+                    <div class="result" id="sevenResult"></div>
+                    <button onclick="slide7()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide8">
+                <div class="question">Câu 08: Valid Zip Code</div>
+                <div class="content">
+                    <input type="text" id="eightInput" />
+                    <div class="result" id="eightResult"></div>
+                    <button onclick="slide8()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide9">
+                <div class="question">
+                    Câu 09: Kiểm tra file hợp lệ hay không
+                </div>
+                <div class="content">
+                    <input type="text" id="nineInput" />
+                    <div class="result" id="nineResult"></div>
+                    <button onclick="slide9()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide10">
+                <div class="question">
+                    Câu 10: Có bao nhiêu chữ số thập phân?
+                </div>
+                <div class="content">
+                    <input type="text" id="tenInput" />
+                    <div class="result" id="tenResult"></div>
+                    <button onclick="slide10()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide11">
+                <div class="question">
+                    Câu 11: Di chuyển chữ in hoa lên phía trước
+                </div>
+                <div class="content">
+                    <input type="text" id="elevenInput" />
+                    <div class="result" id="elevenResult"></div>
+                    <button onclick="slide11()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide12">
+                <div class="question">Câu 12: Xác thực mã PIN ATM</div>
+                <div class="content">
+                    <input type="text" id="twelveInput" />
+                    <div class="result" id="twelveResult"></div>
+                    <button onclick="slide12()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide13">
+                <div class="question">Câu 13: Tách mã sản phẩm</div>
+                <div class="content">
+                    <input type="text" id="thirteenInput" />
+                    <div class="result" id="thirteenResult"></div>
+                    <button onclick="slide13()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide14">
+                <div class="question">
+                    Câu 14: Valid Variable Names (Tên biến hợp lệ)
+                </div>
+                <div class="content">
+                    <input type="text" id="fourteenInput" />
+                    <div class="result" id="fourteenResult"></div>
+                    <button onclick="slide14()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide15">
+                <div class="question">
+                    Câu 15: Valid Hex Code (Mã Hex hợp lệ)
+                </div>
+                <div class="content">
+                    <input type="text" id="fifteenInput" />
+                    <div class="result" id="fifteenResult"></div>
+                    <button onclick="slide15()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide16">
+                <div class="question">
+                    Câu 16: Khoảng trắng giữa chữ thường và chữ hoa
+                </div>
+                <div class="content">
+                    <input
+                        type="text"
+                        id="sixteenInput"
+                        placeholder="SheWalksToTheBeach"
+                    />
+                    <div class="result" id="sixteenResult"></div>
+                    <button onclick="slide16()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide17">
+                <div class="question">Câu 17: Có bao nhiêu nguyên âm?</div>
+                <div class="content">
+                    <input
+                        type="text"
+                        id="seventeenInput"
+                        placeholder="Celebration"
+                    />
+                    <div class="result" id="seventeenResult"></div>
+                    <button onclick="slide17()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide18">
+                <div class="question">Câu 18: Tìm bomb</div>
+                <div class="content">
+                    <input
+                        type="text"
+                        id="eighteenInput"
+                        placeholder="There is a bomb."
+                    />
+                    <div class="result" id="eighteenResult"></div>
+                    <button onclick="slide18()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide19">
+                <div class="question">Câu 19: Xóa nguyên âm khỏi chuỗi</div>
+                <div class="content">
+                    <input type="text" id="nineteenInput" />
+                    <div class="result" id="nineteenResult"></div>
+                    <button onclick="slide19()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide20">
+                <div class="question">
+                    Câu 20: Trả về chỉ mục của nguyên âm đầu tiên
+                </div>
+                <div class="content">
+                    <input type="text" id="twentyInput" />
+                    <div class="result" id="twentyResult"></div>
+                    <button onclick="slide20()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide21">
+                <div class="question">Câu 21: Hashes and Pluses</div>
+                <div class="content">
+                    <input type="text" id="twentyOneInput" placeholder="###+" />
+                    <div class="result" id="twentyOneResult"></div>
+                    <button onclick="slide21()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide22">
+                <div class="question">
+                    Câu 22: Chuyển đổi các từ thành chuỗi nhị phân
+                </div>
+                <div class="content">
+                    <input
+                        type="text"
+                        id="twentyTwoInput"
+                        placeholder="house"
+                    />
+                    <div class="result" id="twentyTwoResult"></div>
+                    <button onclick="slide22()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide23">
+                <div class="question">
+                    Câu 23: Viết hoa chữ cái đầu tiên của mỗi từ
+                </div>
+                <div class="content">
+                    <input
+                        type="text"
+                        id="twentyThreeInput"
+                        placeholder="This is a title"
+                    />
+                    <div class="result" id="twentyThreeResult"></div>
+                    <button onclick="slide23()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide24">
+                <div class="question">Câu 24: Xóa các chữ cái ABC</div>
+                <div class="content">
+                    <input
+                        type="text"
+                        id="twentyFourInput"
+                        placeholder="This might be a bit hard"
+                    />
+                    <div class="result" id="twentyFourResult"></div>
+                    <button onclick="slide24()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide25">
+                <div class="question">Câu 25: Nguyên âm đứt đoạn</div>
+                <div class="content">
+                    <input
+                        type="text"
+                        id="twentyFiveInput"
+                        placeholder="28Tech"
+                    />
+                    <div class="result" id="twentyFiveResult"></div>
+                    <button onclick="slide25()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide26">
+                <div class="question">
+                    Câu 26: Thay thế nguyên âm bằng ký tự khác
+                </div>
+                <div class="content">
+                    <input
+                        type="text"
+                        id="twentySixInput"
+                        placeholder="karachi"
+                    />
+                    <div class="result" id="twentySixResult"></div>
+                    <button onclick="slide26()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide27">
+                <div class="question">Câu 27: Đếm các chữ cái và chữ số</div>
+                <div class="content">
+                    <input
+                        type="text"
+                        id="twentySevenInput"
+                        placeholder="Hello World"
+                    />
+                    <div class="result" id="twentySevenResult"></div>
+                    <button onclick="slide27()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide28">
+                <div class="question">Câu 28: Đếm trạng từ</div>
+                <div class="content">
+                    <input
+                        type="text"
+                        id="twentyEightInput"
+                        placeholder="He hates potatoes."
+                    />
+                    <div class="result" id="twentyEightResult"></div>
+                    <button onclick="slide28()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide29">
+                <div class="question">
+                    Câu 29: Letters Only 2 (Chỉ chữ cái 2)
+                </div>
+                <div class="content">
+                    <input
+                        type="text"
+                        id="twentyNineInput"
+                        placeholder="javascript"
+                    />
+                    <div class="result" id="twentyNineResult"></div>
+                    <button onclick="slide29()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="slide flex-c a-center j-around" id="slide30">
+                <div class="question">Câu 30: Hạn chế chữ và số</div>
+                <div class="content">
+                    <input type="text" id="thirtyInput" placeholder="Bold" />
+                    <div class="result" id="thirtyResult"></div>
+                    <button onclick="slide30()">Kiểm tra</button>
+                </div>
+            </div>
+            <div class="flex-r g10 j-center">
+                <button id="back">Back</button>
+                <button id="next">Next</button>
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
